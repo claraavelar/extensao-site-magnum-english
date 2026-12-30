@@ -21,8 +21,7 @@ Landing page responsiva e interativa desenvolvida para o professor de inglês **
 * Google Fonts (`Bebas Neue` e `Syne`)
 
 ## Acesso ao Projeto
-* **Site publicado (GitHub Pages):** `https://claraavelar.github.io/magnum-english/`
-* ** Site entregue: ** `https://magnum-english.vercel.app/`
+* ** Site: ** `https://magnum-english.vercel.app/`
 
 ## Como executar localmente
 1. Baixe ou clone este repositório.
